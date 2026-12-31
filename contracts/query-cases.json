@@ -1,0 +1,22 @@
+{
+  "about": "Shared examples for reading filters out of typed words. The mock (TypeScript) and the engine (C#) must both pass every case. 'today' is the date the examples assume.",
+  "today": "2026-12-30",
+  "cases": [
+    { "text": "pizza receipt March", "words": ["pizza", "receipt"], "chips": [{ "id": "date:month-3", "kind": "date", "label": "March, any year" }] },
+    { "text": "beach march 2025", "words": ["beach"], "chips": [{ "id": "date:2025-03", "kind": "date", "label": "March 2025" }] },
+    { "text": "exam 2024", "words": ["exam"], "chips": [{ "id": "date:2024", "kind": "date", "label": "2024" }] },
+    { "text": "dec 2025 invoice", "words": ["invoice"], "chips": [{ "id": "date:2025-12", "kind": "date", "label": "December 2025" }] },
+    { "text": "yesterday", "words": [], "chips": [{ "id": "date:yesterday", "kind": "date", "label": "Yesterday" }] },
+    { "text": "notes last week", "words": ["notes"], "chips": [{ "id": "date:last-week", "kind": "date", "label": "Last week" }] },
+    { "text": "dog this year", "words": ["dog"], "chips": [{ "id": "date:this-year", "kind": "date", "label": "This year" }] },
+    { "text": "screenshots wifi password", "words": ["wifi", "password"], "chips": [{ "id": "type:screenshot", "kind": "type", "label": "Screenshots" }] },
+    { "text": "video beach", "words": ["beach"], "chips": [{ "id": "type:video", "kind": "type", "label": "Videos" }] },
+    { "text": "favourite sunset", "words": ["sunset"], "chips": [{ "id": "favourite", "kind": "favourite", "label": "Favourites" }] },
+    { "text": "\"last week\" report", "words": ["report"], "phrases": ["last week"], "chips": [] },
+    { "text": "may i borrow this", "words": ["may", "i", "borrow", "this"], "chips": [] },
+    { "text": "trip may 2026", "words": ["trip"], "chips": [{ "id": "date:2026-05", "kind": "date", "label": "May 2026" }] },
+    { "text": "order 2050", "words": ["order", "2050"], "chips": [] },
+    { "text": "pizza March", "ignored": ["date:month-3"], "words": ["pizza", "march"], "chips": [] },
+    { "text": "   ", "words": [], "chips": [] }
+  ]
+}

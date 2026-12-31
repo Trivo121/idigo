@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <EnableMSTestRunner>true</EnableMSTestRunner>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../../src/Idigo.Engine/Idigo.Engine.csproj" />
+    <PackageReference Include="MSTest" />
+    <Content Include="../../../contracts/query-cases.json" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="old/library-1.sql" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>

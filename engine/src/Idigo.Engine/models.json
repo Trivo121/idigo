@@ -1,0 +1,9 @@
+{
+  "address": "",
+  "files": [
+    { "name": "picture.onnx", "bytes": 109976327, "sha256": "77df21b3cb17a934ba825106e05307b9da0bd232e0011f87085874c0cedf764e" },
+    { "name": "picture-older.onnx", "bytes": 131194502, "sha256": "08c13cf90f7b5b14a441d06b7dfe6cede1eb956cc08dff076b9339b89020e8f5" },
+    { "name": "words.onnx", "bytes": 135755317, "sha256": "7c962adfb740bc50dfbf2fa77d0a9aac82cbbe2a21bf0d80b24b14751a71f0f0" },
+    { "name": "tokenizer.json", "bytes": 7577552, "sha256": "3410d970312fbac7cbf1db12aa908067fc5ec6fa33aabea3055a5440016ce971" }
+  ]
+}

@@ -1,0 +1,6 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <ItemGroup>
+    <ProjectReference Include="../Idigo.Index/Idigo.Index.csproj" />
+    <InternalsVisibleTo Include="Idigo.Tests" />
+  </ItemGroup>
+</Project>

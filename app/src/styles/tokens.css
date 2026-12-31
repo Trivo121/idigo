@@ -1,0 +1,55 @@
+/*
+ * Every colour, size and speed in the app. Components use these names and never raw values.
+ * light-dark() picks the first value in the light theme and the second in the dark theme.
+ */
+:root {
+  color-scheme: light dark;
+
+  --bg: light-dark(#f5f5f8, #16161a);
+  --surface: light-dark(#ffffff, #1f1f25);
+  --hover: light-dark(#ebebf0, #292931);
+  --pressed: light-dark(#dfdfe7, #34343e);
+  --line: light-dark(#dddde4, #33333d);
+  --line-strong: light-dark(#858594, #7e7e8d);
+
+  --text: light-dark(#1a1a21, #ececf1);
+  --text-soft: light-dark(#565663, #b2b2bf);
+  --text-faint: light-dark(#696977, #9797a5);
+
+  --accent: light-dark(#4b50d1, #8e93f7);
+  --accent-hover: light-dark(#3f44b9, #a3a7ff);
+  --on-accent: light-dark(#ffffff, #13132a);
+  --accent-soft: light-dark(#e7e8fb, #2a2b50);
+  --accent-text: light-dark(#3b40b0, #bcbfff);
+
+  --danger: light-dark(#b3261e, #ff9c92);
+  --danger-soft: light-dark(#fbe9e7, #44211e);
+  --warning: light-dark(#7d5200, #f3c26b);
+  --warning-soft: light-dark(#fdf2dc, #3b2e15);
+  --good: light-dark(#1b7345, #7fd6a5);
+  --mark: light-dark(#ffe58f, #6b5a12);
+
+  --shadow-low: 0 1px 2px light-dark(rgb(20 20 40 / 0.1), rgb(0 0 0 / 0.4));
+  --shadow-high: 0 12px 36px light-dark(rgb(20 20 40 / 0.2), rgb(0 0 0 / 0.6)), 0 1px 3px light-dark(rgb(20 20 40 / 0.14), rgb(0 0 0 / 0.5));
+
+  --font: 'Segoe UI Variable Text', 'Segoe UI', Inter, system-ui, sans-serif;
+  --size-small: 0.75rem;
+  --size-body: 0.875rem;
+  --size-title: 1.25rem;
+  --size-large: 1.75rem;
+
+  --radius-small: 4px;
+  --radius: 6px;
+  --radius-large: 10px;
+  --control: 32px;
+
+  --quick: 120ms ease-out;
+  --slow: 180ms ease-out;
+}
+
+:root[data-theme='light'] { color-scheme: light; }
+:root[data-theme='dark'] { color-scheme: dark; }
+
+@media (prefers-reduced-motion: reduce) {
+  :root { --quick: 0ms; --slow: 0ms; }
+}

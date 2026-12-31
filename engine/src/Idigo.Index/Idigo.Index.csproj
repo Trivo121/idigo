@@ -1,0 +1,7 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <ItemGroup>
+    <ProjectReference Include="../Idigo.Library/Idigo.Library.csproj" />
+    <ProjectReference Include="../Idigo.Vision/Idigo.Vision.csproj" />
+    <EmbeddedResource Include="../../../contracts/index.sql" LogicalName="index.sql" />
+  </ItemGroup>
+</Project>

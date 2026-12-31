@@ -1,0 +1,17 @@
+# Downloaded or made by tools. All of it can be made again.
+node_modules/
+dist/
+test-results/
+playwright-report/
+bin/
+obj/
+artifacts/
+.vs/
+venv/
+__pycache__/
+
+# Model files are too large for git. research/make_models.py makes them.
+/research/models/
+
+# Personal settings
+.claude/settings.local.json

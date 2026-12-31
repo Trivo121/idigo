@@ -1,0 +1,4 @@
+.reason { display: block; color: var(--text-faint); font-size: var(--size-small); line-height: 1.4; }
+.reason[data-reason='text'], .reason[data-reason='both'] { color: var(--accent-text); font-weight: 600; }
+.snippet { display: block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: var(--size-small); color: var(--text-soft); }
+.snippet mark { background: var(--mark); color: var(--text); border-radius: 2px; }

@@ -1,0 +1,59 @@
+.frame { position: relative; flex: 1; min-height: 0; display: flex; }
+.scroll { flex: 1; min-width: 0; overflow-y: auto; overflow-x: hidden; scrollbar-gutter: stable; padding: 0 12px 0 24px; overflow-anchor: none; }
+.frame:has(.scrubber) .scroll { scrollbar-width: none; scrollbar-gutter: auto; padding-right: 0; }
+.canvas { position: relative; }
+.section { position: absolute; left: 0; right: 0; }
+.heading {
+  position: sticky; top: 0; z-index: 2; display: flex; align-items: center; gap: 12px; margin: 0 -24px; padding: 0 24px;
+  background: linear-gradient(var(--bg) 78%, transparent);
+}
+.heading h2 { font-size: 1rem; }
+.heading span { color: var(--text-faint); }
+.heading button { height: 26px; padding: 0 8px; border: 0; border-radius: var(--radius-small); background: transparent; color: var(--accent-text); font-weight: 500; opacity: 0; }
+.section:hover .heading button, .heading button:focus-visible { opacity: 1; }
+.heading button:hover { background: var(--accent-soft); }
+.row { position: absolute; left: 0; display: flex; }
+
+.tile { position: relative; flex: none; border-radius: var(--radius-small); }
+.picture { position: relative; overflow: hidden; border-radius: inherit; }
+.picture::after { content: ''; position: absolute; inset: 0; border-radius: inherit; box-shadow: inset 0 0 0 1px light-dark(rgb(0 0 0 / 0.07), rgb(255 255 255 / 0.08)); }
+.picture > img, .picture > span:first-child { width: 100%; height: 100%; object-fit: cover; transition: opacity var(--quick); }
+.tile[data-fit='whole'] .picture { background: var(--hover) !important; }
+.tile[data-fit='whole'] img { object-fit: contain; }
+.tile[data-dim] img { opacity: 0.45; }
+.tile:focus-visible { outline-offset: 2px; z-index: 1; }
+.tile[aria-selected='true'] .picture { outline: 3px solid var(--accent); outline-offset: -3px; }
+.tile[aria-selected='true'] img { opacity: 0.82; }
+
+.pick, .heart {
+  position: absolute; z-index: 1; display: grid; place-items: center; width: 28px; height: 28px; padding: 0; border: 0;
+  border-radius: 14px; background: rgb(20 20 30 / 0.5); color: #fff; opacity: 0; transition: opacity var(--quick);
+}
+.pick { top: 6px; left: 6px; }
+.heart { right: 6px; bottom: 6px; }
+.tile:hover .pick, .tile:hover .heart, .tile:focus-visible .pick, .choosing .pick, .heart[aria-pressed='true'] { opacity: 1; }
+.heart[aria-pressed='true'] { background: transparent; filter: drop-shadow(0 1px 2px rgb(0 0 0 / 0.6)); }
+.pick:hover, .heart:hover { background: rgb(20 20 30 / 0.75); }
+.tile[aria-selected='true'] .pick { opacity: 1; background: var(--accent); color: var(--on-accent); }
+.badge {
+  position: absolute; z-index: 1; left: 6px; bottom: 6px; display: flex; align-items: center; gap: 4px; padding: 2px 7px;
+  border-radius: 10px; background: rgb(20 20 30 / 0.66); color: #fff; font-size: var(--size-small); font-variant-numeric: tabular-nums;
+}
+.broken { display: grid; place-items: center; height: 100%; color: var(--text-faint); background: var(--hover); }
+.caption { padding: 6px 2px 0; font-size: var(--size-small); line-height: 1.4; overflow: hidden; }
+
+.scrubber { position: relative; flex: none; width: 60px; margin: 8px 0; touch-action: none; }
+.scrubber:focus-visible { outline-offset: -2px; border-radius: var(--radius); }
+.year { position: absolute; right: 12px; translate: 0 -50%; color: var(--text-faint); font-size: var(--size-small); font-variant-numeric: tabular-nums; pointer-events: none; }
+.tick { position: absolute; right: 12px; width: 8px; height: 1px; background: var(--line-strong); opacity: 0.5; pointer-events: none; }
+.cursor { position: absolute; right: 8px; width: 28px; height: 3px; translate: 0 -50%; border-radius: 2px; background: var(--accent); pointer-events: none; }
+.bubble {
+  position: absolute; right: 48px; translate: 0 -50%; padding: 4px 10px; border-radius: var(--radius); background: var(--surface); border: 1px solid var(--line);
+  box-shadow: var(--shadow-high); font-weight: 500; white-space: nowrap; pointer-events: none; opacity: 0; transition: opacity var(--quick); z-index: 3;
+}
+.scrubber:hover .bubble, .scrubber[data-dragging] .bubble, .scrubber:focus-visible .bubble { opacity: 1; }
+
+.bar { display: flex; align-items: center; gap: 4px; flex: 1; min-width: 0; }
+.bar strong { margin-right: 8px; font-weight: 600; white-space: nowrap; }
+
+.chips { display: flex; gap: 8px; flex-wrap: wrap; padding: 0 24px 12px; }

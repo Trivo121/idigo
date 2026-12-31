@@ -1,0 +1,8 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <ItemGroup>
+    <ProjectReference Include="../Idigo.Contract/Idigo.Contract.csproj" />
+    <PackageReference Include="Microsoft.Data.Sqlite" />
+    <EmbeddedResource Include="../../../contracts/library.sql" LogicalName="library.sql" />
+    <InternalsVisibleTo Include="Idigo.Tests" />
+  </ItemGroup>
+</Project>

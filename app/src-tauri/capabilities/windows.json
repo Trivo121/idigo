@@ -1,0 +1,7 @@
+{
+  "$schema": "../gen/schemas/desktop-schema.json",
+  "identifier": "windows",
+  "description": "What the pages may use directly. Everything else goes through the `call` command.",
+  "windows": ["main", "quick"],
+  "permissions": ["core:event:allow-listen", "core:event:allow-unlisten"]
+}

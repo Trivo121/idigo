@@ -1,0 +1,10 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../../src/Idigo.Files/Idigo.Files.csproj" />
+    <Compile Include="../Idigo.Tests/Workspace.cs" />
+    <Compile Include="../Idigo.Tests/SafetyRun.cs" />
+  </ItemGroup>
+</Project>
