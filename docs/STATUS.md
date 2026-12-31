@@ -15,6 +15,7 @@ Updated: 31 December 2026. Whoever finishes a task updates this page.
 | Models | Chosen, compressed and measured. The files can be made with two scripts. **Not hosted yet, so "Download" cannot work.** |
 | Search test set | Not started |
 | Release work | Not started |
+| Documentation | Written, with screenshots of the demo. **Take new ones when a screen changes.** |
 
 **Next:** part 3 of [WINDOWS_SETUP.md](WINDOWS_SETUP.md), then the list "To check on a real Windows PC" below.
 
